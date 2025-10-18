@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Inpainting Editor",
+  "description": "An application that allows users to upload an image, select an area with a brush tool, and use the Gemini AI model to edit the selected region based on a text prompt.",
+  "requestFramePermissions": []
+}
